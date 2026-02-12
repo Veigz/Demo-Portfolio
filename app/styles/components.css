@@ -1,0 +1,27 @@
+@layer components{
+    .heading1{
+        font-size:64px;
+        font-family: "Joan";
+        color:#EEEEEE;
+    }
+
+    .heading2{
+        font-size:48px;
+        font-family: "Joan";
+        color:#A88C8C;
+        text-decoration:underline;
+    }
+
+    .heading3{
+        font-size:40px;
+        font-family: "Joan";
+        color:#da3232;
+        opacity:75%;
+    }
+
+    .paragraph{
+        font-size:16px;
+        font-family: "Joan";
+        color:#EEEEEE;
+    }
+}
