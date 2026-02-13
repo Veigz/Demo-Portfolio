@@ -24,4 +24,24 @@
         font-family: "Joan";
         color:#EEEEEE;
     }
+
+    .navbar{
+        background-color: #8E1616;
+        color: #EEEEEE;
+        font-family: "Joan";
+        width:max;
+        height:184px;
+    }
+
+    .nav_div{
+        display:inline;
+        align-items: center;
+    }
+
+    .nav-links{
+        align-items: right;
+        display:inline;
+        margin-left: 60px;
+    }
+
 }
